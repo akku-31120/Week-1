@@ -11,3 +11,7 @@ This is my node.js project
 ## Learning
 I learned how to use Git and Github
 
+## Internship Task
+completed as  part of a Week 1 internship assignment
+
+
