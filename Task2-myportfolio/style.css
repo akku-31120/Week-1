@@ -96,7 +96,7 @@ header {
     font-weight: bold;
 }
 
-.profile img {
+/* .profile img {
     width: 280px;
     height: 280px;
     border-radius: 50%;
@@ -104,7 +104,7 @@ header {
     object-fit: cover;
     object-position: center 30%;
     display: block;
-}
+} */
 
 
 .section {
@@ -216,10 +216,10 @@ footer {
         font-size: 38px;
     }
 
-    .profile img {
+    /* .profile img {
         width: 200px;
         height: 200px;
-    }
+    } */
 
     .heading {
         font-size: 28px;
